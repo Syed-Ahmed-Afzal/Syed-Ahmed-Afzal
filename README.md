@@ -17,4 +17,4 @@ I build production firmware for safety-relevant elevator controllers for the Ger
 
 ### Contact
 
-[Portfolio](https://portfolio-inky-psi-56.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/syed-ahmed-afzal-0b70031bb) · syedahmedafzal11@gmail.com
+[Portfolio](https://syedahmedafzal.vercel.app) · [LinkedIn](https://www.linkedin.com/in/syed-ahmed-afzal-0b70031bb) · syedahmedafzal11@gmail.com
